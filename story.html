@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story | Carpe Diem</title>
+    <meta name="description" content="Carpe Diem orchestrates Central Kerala's most exclusive weddings and galas. Premium event management based in Kottayam. Enquire for signature curations.">
+    <link rel="preload" href="assets/fev.png" as="image">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    
+    <!-- SEO: JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "mainEntity": {
+        "@type": "LocalBusiness",
+        "name": "Carpe Diem",
+        "description": "Exclusive event management and luxury wedding choreography for high-net-worth clients across Central Kerala. Specializing in venues across Kottayam, Kumarakom, and Thiruvalla.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Kottayam",
+          "addressRegion": "Kerala",
+          "addressCountry": "IN"
+        }
+      }
+    }
+    </script>
+  </head>
+  <body class="bg-[var(--bg-color)] text-[var(--text-color)] antialiased" style="visibility: hidden; opacity: 0;">
+    <!-- Nav Pill -->
+    <header class="fixed top-6 left-1/2 -translate-x-1/2 z-[999] w-[90%] md:w-[75%] max-w-5xl glass-nav rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300">
+      <a href="index.html" class="font-cormorant text-xl md:text-2xl font-medium tracking-tight hover:opacity-80 transition-opacity">Carpe Diem</a>
+      
+      <nav class="hidden md:flex items-center gap-6 lg:gap-8 font-medium text-sm md:text-base">
+        <!-- Active class for Story: text-[var(--accent-color)] -->
+        <a href="index.html" class="hover:text-[var(--accent-color)] transition-colors focus-ring rounded-[2px]">Home</a>
+        <a href="story.html" class="text-[var(--accent-color)] transition-colors focus-ring rounded-[2px]">Story</a>
+        <a href="services.html" class="hover:text-[var(--accent-color)] transition-colors focus-ring rounded-[2px]">Services</a>
+        <a href="portfolio.html" class="hover:text-[var(--accent-color)] transition-colors focus-ring rounded-[2px]">Portfolio</a>
+        <a href="testimonials.html" class="hover:text-[var(--accent-color)] transition-colors focus-ring rounded-[2px]">Testimonials</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:gap-4">
+        <a href="/#contact" class="inline-flex btn-solid !w-10 !h-10 md:!w-auto md:!h-auto md:!px-5 md:!py-2 !p-0 !text-sm items-center justify-center"><span class="hidden md:inline">Enquire</span><i class="ri-phone-fill md:ml-1 text-base"></i></a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 focus-ring rounded-full z-50 relative">
+          <i class="ri-menu-line text-xl transition-transform duration-300" id="mobile-menu-icon"></i>
+        </button>
+      </div>
+      
+      <!-- Mobile Dropdown -->
+      <div id="mobile-menu" class="absolute top-full left-0 right-0 mt-4 bg-[var(--bg-color)]/95 backdrop-blur-xl rounded-2xl flex flex-col items-center py-6 gap-6 font-medium text-lg opacity-0 pointer-events-none translate-y-[-10px] transition-all duration-300 md:hidden border border-[var(--text-color)]/10 shadow-tier-3">
+        <!-- Active class for Story: text-[var(--accent-color)] -->
+        <a href="index.html" class="mobile-link hover:text-[var(--accent-color)] transition-colors w-full text-center py-2">Home</a>
+        <a href="story.html" class="mobile-link text-[var(--accent-color)] transition-colors w-full text-center py-2">Story</a>
+        <a href="services.html" class="mobile-link hover:text-[var(--accent-color)] transition-colors w-full text-center py-2">Services</a>
+        <a href="portfolio.html" class="mobile-link hover:text-[var(--accent-color)] transition-colors w-full text-center py-2">Portfolio</a>
+        <a href="testimonials.html" class="mobile-link hover:text-[var(--accent-color)] transition-colors w-full text-center py-2">Testimonials</a>
+        <button id="theme-toggle-mobile" class="btn-solid w-[80%] mx-auto !py-2.5 mb-2 flex items-center justify-center gap-3 focus-ring transition-transform text-sm" aria-label="Toggle theme">
+        </button>
+      </div>
+    </header>
+
+    <!-- Theme Toggle (Desktop) -->
+    <button id="theme-toggle" class="fixed z-[999] glass-card w-12 h-12 rounded-full flex items-center justify-center focus-ring hover:scale-110 transition-all duration-300 hidden md:flex top-[33px] hover:text-[var(--accent-color)] active:text-[var(--accent-color)] hover:border-[var(--accent-color)] active:border-[var(--accent-color)]" style="right: max(1.5rem, calc(50vw - min(37.5vw, 512px) - 5.5rem));" aria-label="Toggle theme">
+    </button>
+
+    <!-- WhatsApp Button -->
+    <!-- TODO: CLIENT_INPUT_REQUIRED -->
+    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-[990] glass-card w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center focus-ring hover:scale-110 transition-all duration-300 hover:text-[var(--accent-color)] active:text-[var(--accent-color)] hover:border-[var(--accent-color)] active:border-[var(--accent-color)]" aria-label="Contact on WhatsApp">
+      <svg class="w-6 h-6 md:w-7 md:h-7 text-[var(--text-color)]" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+
+    <main class="min-h-screen pt-32 pb-16">
+      <canvas id="blueprint-canvas" class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-40"></canvas>
+      
+      <header class="max-w-7xl mx-auto px-6 lg:px-16 pt-16 md:pt-20 relative z-10 flex flex-col items-center text-center">
+        <div class="overflow-hidden w-full">
+          <h1 class="story-header font-cormorant text-5xl md:text-6xl lg:text-7xl font-medium leading-[0.85] tracking-tighter text-[var(--text-color)] mb-8">
+            <!-- Redefining Luxury in Central Kerala -->
+            Redefining Luxury <br/> <span class="text-[var(--accent-color)] italic">in Central Kerala</span>
+          </h1>
+        </div>
+        <div class="overflow-hidden w-full max-w-2xl flex justify-center">
+          <p class="story-body text-base md:text-lg lg:text-xl font-light tracking-wide opacity-80 leading-relaxed text-justify indent-12 md:indent-16">
+            <!-- We curate transcendent experiences for high-net-worth individuals, blending timeless tradition with modern opulence. -->
+            We curate transcendent experiences for high-net-worth individuals across Kottayam, Thiruvalla, and Kumarakom, blending timeless tradition with modern opulence.
+          </p>
+        </div>
+      </header>
+
+      <article class="max-w-7xl mx-auto px-6 lg:px-16 relative z-10">
+        <!-- Section 1 (Odd: Image Left / Text Right... wait, original section 1 was Text Left / Image Right) -->
+        <!-- Original Section 1 is Text Left / Image Right. Let's make Section 1: Text Left / Image Right, Section 2: Image Left / Text Right, Section 3: Text Left / Image Right, Section 4: Image Left / Text Right -->
+        
+        <!-- SECTION 1 -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-24 items-center">
+          <div class="md:col-span-7 lg:col-span-6 z-20">
+            <div class="overflow-hidden mb-6">
+              <h2 class="story-header font-cormorant text-4xl md:text-5xl lg:text-6xl font-medium leading-[0.9] tracking-tighter text-[var(--text-color)]">
+                <!-- The Architecture of Elegance -->
+                The Architecture <br/> <span class="text-[var(--accent-color)] italic">of Elegance</span>
+              </h2>
+            </div>
+            <div class="overflow-hidden mb-8">
+              <p class="story-body text-base md:text-lg lg:text-xl font-light tracking-wide opacity-80 leading-relaxed">
+                <!-- Rooted in Kottayam, serving the most discerning families across Central Kerala. -->
+                Rooted in Kottayam, serving the most discerning families across Central Kerala. We don't just plan events; we architect memories with effortless precision and grace.
+              </p>
+            </div>
+            <div class="overflow-hidden mt-6">
+              <div class="story-body inline-block">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm">
+                  Follow Our Journey <i class="ri-instagram-line ml-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-5 lg:col-span-6 md:col-start-7 lg:col-start-7 z-10 mt-12 md:mt-0 relative">
+            <div class="w-full aspect-[3/4] bg-[var(--text-color)]/5 shadow-tier-3 relative overflow-hidden flex items-center justify-center rounded-2xl story-image-container">
+              <!-- Placeholder for hero image -->
+              <span class="text-[var(--text-color)]/30 tracking-[0.3em] text-xs uppercase font-medium">Visual Curated by Ash</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2 -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-24 items-center mt-8 md:mt-16">
+          <div class="md:col-span-5 lg:col-span-5 order-2 md:order-1 relative z-10">
+             <div class="w-full aspect-square bg-[var(--text-color)]/5 shadow-tier-2 relative overflow-hidden flex items-center justify-center rounded-2xl story-image-container">
+               <!-- Placeholder for location image -->
+               <span class="text-[var(--text-color)]/40 tracking-[0.3em] text-xs uppercase font-medium text-center px-4">Kumarakom Backwaters</span>
+             </div>
+          </div>
+          <div class="md:col-span-6 lg:col-span-5 md:col-start-7 lg:col-start-7 order-1 md:order-2 z-20">
+            <div class="overflow-hidden mb-6">
+              <h2 class="story-header font-cormorant text-4xl md:text-5xl lg:text-6xl font-medium leading-[1] tracking-tight text-[var(--text-color)]">
+                <!-- A Legacy in Central Kerala -->
+                A Legacy in <br/> Central Kerala
+              </h2>
+            </div>
+            <div class="overflow-hidden mb-6">
+              <p class="story-body text-sm md:text-base lg:text-lg font-light tracking-wide opacity-80 leading-relaxed">
+                <!-- From the heritage bungalows of Thiruvalla to the luxury resorts of Kumarakom. -->
+                From the heritage bungalows of Thiruvalla to the luxury resorts of Kumarakom, our operational footprint is defined by profound local knowledge and an uncompromising standard of luxury. 
+              </p>
+            </div>
+            <div class="overflow-hidden">
+              <p class="story-body text-sm md:text-base lg:text-lg font-light tracking-wide opacity-80 leading-relaxed mt-4">
+                <!-- We merge refined aesthetics with deep cultural roots. -->
+                We merge refined aesthetics with deep cultural roots, ensuring every celebration is both spectacular and intimately familiar to our high-net-worth clientele.
+              </p>
+            </div>
+            <div class="overflow-hidden mt-8">
+              <div class="story-body inline-block">
+                <a href="portfolio.html" class="btn-ghost text-sm">
+                  View Selected Works <i class="ri-arrow-right-line ml-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3 -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-24 items-center mt-8 md:mt-16">
+          <div class="md:col-span-7 lg:col-span-6 z-20">
+            <div class="overflow-hidden mb-6">
+              <h2 class="story-header font-cormorant text-4xl md:text-5xl lg:text-6xl font-medium leading-[1] tracking-tight text-[var(--text-color)]">
+                <!-- Artistry & Execution -->
+                Artistry & <br/> <span class="text-[var(--accent-color)] italic">Execution</span>
+              </h2>
+            </div>
+            <div class="overflow-hidden mb-8">
+              <p class="story-body text-base md:text-lg lg:text-xl font-light tracking-wide opacity-80 leading-relaxed">
+                <!-- Meticulous planning meets visionary design. -->
+                Meticulous planning meets visionary design. We manage every detail, from vendor orchestration to bespoke floral architecture, ensuring a flawless narrative from conception to the final departure.
+              </p>
+            </div>
+            <div class="overflow-hidden mt-6">
+              <div class="story-body inline-block">
+                <a href="testimonials.html" class="btn-ghost text-sm">
+                  Read Client Testimonials <i class="ri-arrow-right-line ml-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="md:col-span-5 lg:col-span-6 md:col-start-7 lg:col-start-7 z-10 mt-12 md:mt-0 relative">
+            <div class="w-full aspect-[4/5] bg-[var(--text-color)]/5 shadow-tier-3 relative overflow-hidden flex items-center justify-center rounded-2xl story-image-container">
+              <!-- Placeholder for detail image -->
+              <span class="text-[var(--text-color)]/30 tracking-[0.3em] text-xs uppercase font-medium">Floral Architecture</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4 -->
+        <section class="grid grid-cols-1 md:grid-cols-12 gap-8 py-12 md:py-24 items-center mt-8 md:mt-16">
+          <div class="md:col-span-5 lg:col-span-5 order-2 md:order-1 relative z-10">
+             <div class="w-full aspect-[16/9] bg-[var(--text-color)]/5 shadow-tier-2 relative overflow-hidden flex items-center justify-center rounded-2xl story-image-container">
+               <!-- Placeholder for atmosphere image -->
+               <span class="text-[var(--text-color)]/40 tracking-[0.3em] text-xs uppercase font-medium text-center px-4">Ambient Execution</span>
+             </div>
+          </div>
+          <div class="md:col-span-6 lg:col-span-5 md:col-start-7 lg:col-start-7 order-1 md:order-2 z-20">
+            <div class="overflow-hidden mb-6">
+              <h2 class="story-header font-cormorant text-4xl md:text-5xl lg:text-6xl font-medium leading-[1] tracking-tight text-[var(--text-color)]">
+                <!-- Beyond the Expected -->
+                Beyond the <br/> Expected
+              </h2>
+            </div>
+            <div class="overflow-hidden mb-6">
+              <p class="story-body text-sm md:text-base lg:text-lg font-light tracking-wide opacity-80 leading-relaxed">
+                <!-- Our commitment transcends standard event management. -->
+                Our commitment transcends standard event management. We operate as an extension of your family, absorbing stress and delivering an environment where you are merely a guest at your own celebration.
+              </p>
+            </div>
+            <div class="overflow-hidden">
+              <p class="story-body text-sm md:text-base lg:text-lg font-light tracking-wide opacity-80 leading-relaxed mt-4">
+                <!-- True luxury is invisible until it is felt. -->
+                True luxury is invisible until it is felt. We choreograph the unseen moments, guaranteeing an atmosphere of absolute serenity and celebration.
+              </p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-[998] bg-obsidian text-cream border-t border-[var(--accent-color)] py-16 px-6 lg:px-16" style="background-color: var(--color-obsidian); color: var(--color-cream);">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="flex flex-col gap-6">
+          <div class="font-cormorant text-2xl md:text-3xl font-medium tracking-tight">Carpe Diem</div>
+          <p class="opacity-60 text-sm md:text-base max-w-xs">The quiet hand behind Central Kerala's most unforgettable celebrations.</p>
+          <div class="flex gap-4 mt-2">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent-color)] transition-colors"><i class="ri-instagram-line text-xl"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--accent-color)] transition-colors"><i class="ri-youtube-line text-xl"></i></a>
+            <a href="mailto:hello@carpediem.com" class="hover:text-[var(--accent-color)] transition-colors"><i class="ri-mail-line text-xl"></i></a>
+          </div>
+        </div>
+        
+        <div class="flex flex-col gap-4">
+          <h4 class="font-medium mb-2 tracking-widest uppercase text-xs md:text-sm opacity-50">Direct Contact</h4>
+          <!-- TODO: CLIENT_INPUT_REQUIRED -->
+          <p class="text-sm md:text-base opacity-80">123 Luxury Avenue,<br>Kottayam, Kerala 686001</p>
+          <!-- TODO: CLIENT_INPUT_REQUIRED -->
+          <a href="mailto:hello@carpediem.com" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors mt-2">hello@carpediem.com</a>
+          <!-- TODO: CLIENT_INPUT_REQUIRED -->
+          <a href="tel:+919876543210" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">+91 98765 43210</a>
+        </div>
+        
+        <div class="flex flex-col gap-4">
+          <h4 class="font-medium mb-2 tracking-widest uppercase text-xs md:text-sm opacity-50">Quick Links</h4>
+          <a href="index.html" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">Home</a>
+          <a href="story.html" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">Story</a>
+          <a href="services.html" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">Services</a>
+          <a href="portfolio.html" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">Portfolio</a>
+          <a href="testimonials.html" class="text-sm md:text-base hover:text-[var(--accent-color)] transition-colors">Testimonials</a>
+        </div>
+      </div>
+      
+      <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white border-opacity-10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs opacity-50">
+        <p>&copy; 2026 Carpe Diem. All rights reserved.</p>
+        <p>Architected by Ash</p>
+      </div>
+    </footer>
+
+    <script type="module" defer src="/src/main.ts"></script>
+  </body>
+</html>

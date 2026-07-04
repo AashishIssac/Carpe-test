@@ -1,0 +1,41 @@
+[
+  {
+    "type": "card",
+    "quote": "From sourcing rare floral varieties to curating the perfect classical ensemble, their dedication to authenticity elevated our intimate gathering beyond all expectations.",
+    "event": "Silver Jubilee",
+    "location": "MUNNAR"
+  },
+  {
+    "type": "image",
+    "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
+    "alt": "Event Setup"
+  },
+  {
+    "type": "card",
+    "quote": "We wanted a celebration that spoke to our minimalist aesthetic without losing the warmth of Kerala hospitality. The team achieved this delicate balance flawlessly.",
+    "event": "Private Soiree",
+    "location": "WAYANAD"
+  },
+  {
+    "type": "hero_quote",
+    "quote": "They don't just plan events; they compose architectural experiences that linger in memory.",
+    "author": "The Menon Family, Kochi"
+  },
+  {
+    "type": "card",
+    "quote": "Their vendor relationships and local expertise meant that challenges were resolved before we even knew they existed. A truly premium, white-glove service.",
+    "event": "Heritage Wedding",
+    "location": "ALAPPUZHA"
+  },
+  {
+    "type": "image",
+    "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80",
+    "alt": "Table Arrangement"
+  },
+  {
+    "type": "card",
+    "quote": "The architectural floral arrangements and bespoke culinary curation transformed a standard venue into a regal estate. Carpe Diem's aesthetic sensibility is unmatched in the region.",
+    "event": "Regal Wedding",
+    "location": "THRISSUR"
+  }
+]
